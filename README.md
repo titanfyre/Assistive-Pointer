@@ -50,11 +50,6 @@ Device discovery reads the active capture snapshot every 500 ms; each transforme
 
 ## Demo and production licenses
 
-The matching Interceptor-Keyboard-Mouse demo driver source is available; see
-[driver/README.md](driver/README.md) for build instructions and separate
-evaluation-source terms. Those terms apply to Titan-authored driver code. Third-party
-source licenses and existing application/SDK licenses remain applicable. Full/commercial
-implementation and private signing or activation material are excluded.
 
 Every application feature and its user-mode source are available. The driver is a **one-hour demo**, counted from the first capture after Windows starts and shared across applications using that driver. At expiry it returns to passthrough. Windows **Restart** starts another evaluation period.
 
